@@ -1,0 +1,962 @@
+{
+  "ok": true,
+  "frames_root": "/Users/huzhangyi/Documents/Codex/2026-06-13/feixiao-pet-github/work/installed-frames",
+  "errors": [],
+  "warnings": [],
+  "rows": [
+    {
+      "state": "idle",
+      "expected_frames": 6,
+      "actual_frames": 6,
+      "extraction_method": null,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "/Users/huzhangyi/Documents/Codex/2026-06-13/feixiao-pet-github/work/installed-frames/idle/00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 20548,
+          "bbox": [
+            17,
+            5,
+            175,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 1,
+          "file": "/Users/huzhangyi/Documents/Codex/2026-06-13/feixiao-pet-github/work/installed-frames/idle/01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 20548,
+          "bbox": [
+            17,
+            5,
+            175,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 2,
+          "file": "/Users/huzhangyi/Documents/Codex/2026-06-13/feixiao-pet-github/work/installed-frames/idle/02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 18789,
+          "bbox": [
+            21,
+            5,
+            171,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 3,
+          "file": "/Users/huzhangyi/Documents/Codex/2026-06-13/feixiao-pet-github/work/installed-frames/idle/03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 20548,
+          "bbox": [
+            17,
+            5,
+            175,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 4,
+          "file": "/Users/huzhangyi/Documents/Codex/2026-06-13/feixiao-pet-github/work/installed-frames/idle/04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 20473,
+          "bbox": [
+            20,
+            5,
+            173,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 5,
+          "file": "/Users/huzhangyi/Documents/Codex/2026-06-13/feixiao-pet-github/work/installed-frames/idle/05.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 20548,
+          "bbox": [
+            17,
+            5,
+            175,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        }
+      ]
+    },
+    {
+      "state": "running-right",
+      "expected_frames": 8,
+      "actual_frames": 8,
+      "extraction_method": null,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "/Users/huzhangyi/Documents/Codex/2026-06-13/feixiao-pet-github/work/installed-frames/running-right/00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 18499,
+          "bbox": [
+            12,
+            5,
+            180,
+            200
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 1,
+          "file": "/Users/huzhangyi/Documents/Codex/2026-06-13/feixiao-pet-github/work/installed-frames/running-right/01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 18124,
+          "bbox": [
+            14,
+            5,
+            177,
+            199
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 2,
+          "file": "/Users/huzhangyi/Documents/Codex/2026-06-13/feixiao-pet-github/work/installed-frames/running-right/02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 17365,
+          "bbox": [
+            15,
+            6,
+            176,
+            200
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 3,
+          "file": "/Users/huzhangyi/Documents/Codex/2026-06-13/feixiao-pet-github/work/installed-frames/running-right/03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 17606,
+          "bbox": [
+            17,
+            6,
+            175,
+            200
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 4,
+          "file": "/Users/huzhangyi/Documents/Codex/2026-06-13/feixiao-pet-github/work/installed-frames/running-right/04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 17466,
+          "bbox": [
+            15,
+            8,
+            177,
+            198
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 5,
+          "file": "/Users/huzhangyi/Documents/Codex/2026-06-13/feixiao-pet-github/work/installed-frames/running-right/05.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 17724,
+          "bbox": [
+            15,
+            6,
+            177,
+            195
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 6,
+          "file": "/Users/huzhangyi/Documents/Codex/2026-06-13/feixiao-pet-github/work/installed-frames/running-right/06.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 17599,
+          "bbox": [
+            17,
+            6,
+            175,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 7,
+          "file": "/Users/huzhangyi/Documents/Codex/2026-06-13/feixiao-pet-github/work/installed-frames/running-right/07.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 17149,
+          "bbox": [
+            15,
+            9,
+            177,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        }
+      ]
+    },
+    {
+      "state": "running-left",
+      "expected_frames": 8,
+      "actual_frames": 8,
+      "extraction_method": null,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "/Users/huzhangyi/Documents/Codex/2026-06-13/feixiao-pet-github/work/installed-frames/running-left/00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 17149,
+          "bbox": [
+            15,
+            9,
+            177,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 1,
+          "file": "/Users/huzhangyi/Documents/Codex/2026-06-13/feixiao-pet-github/work/installed-frames/running-left/01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 17599,
+          "bbox": [
+            17,
+            6,
+            175,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 2,
+          "file": "/Users/huzhangyi/Documents/Codex/2026-06-13/feixiao-pet-github/work/installed-frames/running-left/02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 17724,
+          "bbox": [
+            15,
+            6,
+            177,
+            195
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 3,
+          "file": "/Users/huzhangyi/Documents/Codex/2026-06-13/feixiao-pet-github/work/installed-frames/running-left/03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 17485,
+          "bbox": [
+            15,
+            8,
+            177,
+            198
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 4,
+          "file": "/Users/huzhangyi/Documents/Codex/2026-06-13/feixiao-pet-github/work/installed-frames/running-left/04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 17606,
+          "bbox": [
+            17,
+            6,
+            175,
+            200
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 5,
+          "file": "/Users/huzhangyi/Documents/Codex/2026-06-13/feixiao-pet-github/work/installed-frames/running-left/05.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 17328,
+          "bbox": [
+            15,
+            6,
+            176,
+            200
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 6,
+          "file": "/Users/huzhangyi/Documents/Codex/2026-06-13/feixiao-pet-github/work/installed-frames/running-left/06.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 18154,
+          "bbox": [
+            14,
+            5,
+            177,
+            199
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 7,
+          "file": "/Users/huzhangyi/Documents/Codex/2026-06-13/feixiao-pet-github/work/installed-frames/running-left/07.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 18499,
+          "bbox": [
+            12,
+            5,
+            180,
+            200
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        }
+      ]
+    },
+    {
+      "state": "waving",
+      "expected_frames": 4,
+      "actual_frames": 4,
+      "extraction_method": null,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "/Users/huzhangyi/Documents/Codex/2026-06-13/feixiao-pet-github/work/installed-frames/waving/00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 20157,
+          "bbox": [
+            20,
+            5,
+            172,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 1,
+          "file": "/Users/huzhangyi/Documents/Codex/2026-06-13/feixiao-pet-github/work/installed-frames/waving/01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 20270,
+          "bbox": [
+            20,
+            5,
+            172,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 2,
+          "file": "/Users/huzhangyi/Documents/Codex/2026-06-13/feixiao-pet-github/work/installed-frames/waving/02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 20160,
+          "bbox": [
+            20,
+            5,
+            172,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 3,
+          "file": "/Users/huzhangyi/Documents/Codex/2026-06-13/feixiao-pet-github/work/installed-frames/waving/03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 20284,
+          "bbox": [
+            20,
+            5,
+            172,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        }
+      ]
+    },
+    {
+      "state": "jumping",
+      "expected_frames": 5,
+      "actual_frames": 5,
+      "extraction_method": null,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "/Users/huzhangyi/Documents/Codex/2026-06-13/feixiao-pet-github/work/installed-frames/jumping/00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 19061,
+          "bbox": [
+            12,
+            33,
+            179,
+            206
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 1,
+          "file": "/Users/huzhangyi/Documents/Codex/2026-06-13/feixiao-pet-github/work/installed-frames/jumping/01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 19772,
+          "bbox": [
+            12,
+            5,
+            181,
+            201
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 2,
+          "file": "/Users/huzhangyi/Documents/Codex/2026-06-13/feixiao-pet-github/work/installed-frames/jumping/02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 19372,
+          "bbox": [
+            12,
+            6,
+            181,
+            196
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 3,
+          "file": "/Users/huzhangyi/Documents/Codex/2026-06-13/feixiao-pet-github/work/installed-frames/jumping/03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 19791,
+          "bbox": [
+            10,
+            9,
+            182,
+            201
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 4,
+          "file": "/Users/huzhangyi/Documents/Codex/2026-06-13/feixiao-pet-github/work/installed-frames/jumping/04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 16940,
+          "bbox": [
+            16,
+            39,
+            175,
+            206
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        }
+      ]
+    },
+    {
+      "state": "failed",
+      "expected_frames": 8,
+      "actual_frames": 8,
+      "extraction_method": null,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "/Users/huzhangyi/Documents/Codex/2026-06-13/feixiao-pet-github/work/installed-frames/failed/00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 19350,
+          "bbox": [
+            22,
+            5,
+            170,
+            201
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 1,
+          "file": "/Users/huzhangyi/Documents/Codex/2026-06-13/feixiao-pet-github/work/installed-frames/failed/01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 18767,
+          "bbox": [
+            23,
+            7,
+            169,
+            202
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 2,
+          "file": "/Users/huzhangyi/Documents/Codex/2026-06-13/feixiao-pet-github/work/installed-frames/failed/02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 18469,
+          "bbox": [
+            24,
+            8,
+            168,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 3,
+          "file": "/Users/huzhangyi/Documents/Codex/2026-06-13/feixiao-pet-github/work/installed-frames/failed/03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 18290,
+          "bbox": [
+            24,
+            8,
+            168,
+            202
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 4,
+          "file": "/Users/huzhangyi/Documents/Codex/2026-06-13/feixiao-pet-github/work/installed-frames/failed/04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 18233,
+          "bbox": [
+            24,
+            8,
+            167,
+            202
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 5,
+          "file": "/Users/huzhangyi/Documents/Codex/2026-06-13/feixiao-pet-github/work/installed-frames/failed/05.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 18006,
+          "bbox": [
+            25,
+            10,
+            167,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 6,
+          "file": "/Users/huzhangyi/Documents/Codex/2026-06-13/feixiao-pet-github/work/installed-frames/failed/06.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 18141,
+          "bbox": [
+            24,
+            10,
+            168,
+            202
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 7,
+          "file": "/Users/huzhangyi/Documents/Codex/2026-06-13/feixiao-pet-github/work/installed-frames/failed/07.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 18217,
+          "bbox": [
+            24,
+            8,
+            168,
+            201
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        }
+      ]
+    },
+    {
+      "state": "waiting",
+      "expected_frames": 6,
+      "actual_frames": 6,
+      "extraction_method": null,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "/Users/huzhangyi/Documents/Codex/2026-06-13/feixiao-pet-github/work/installed-frames/waiting/00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 18747,
+          "bbox": [
+            20,
+            12,
+            172,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 1,
+          "file": "/Users/huzhangyi/Documents/Codex/2026-06-13/feixiao-pet-github/work/installed-frames/waiting/01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 18789,
+          "bbox": [
+            21,
+            5,
+            171,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 2,
+          "file": "/Users/huzhangyi/Documents/Codex/2026-06-13/feixiao-pet-github/work/installed-frames/waiting/02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 19354,
+          "bbox": [
+            21,
+            9,
+            171,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 3,
+          "file": "/Users/huzhangyi/Documents/Codex/2026-06-13/feixiao-pet-github/work/installed-frames/waiting/03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 19306,
+          "bbox": [
+            22,
+            8,
+            170,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 4,
+          "file": "/Users/huzhangyi/Documents/Codex/2026-06-13/feixiao-pet-github/work/installed-frames/waiting/04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 18831,
+          "bbox": [
+            18,
+            6,
+            174,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 5,
+          "file": "/Users/huzhangyi/Documents/Codex/2026-06-13/feixiao-pet-github/work/installed-frames/waiting/05.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 18687,
+          "bbox": [
+            18,
+            8,
+            174,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        }
+      ]
+    },
+    {
+      "state": "running",
+      "expected_frames": 6,
+      "actual_frames": 6,
+      "extraction_method": null,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "/Users/huzhangyi/Documents/Codex/2026-06-13/feixiao-pet-github/work/installed-frames/running/00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 20461,
+          "bbox": [
+            17,
+            5,
+            175,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 1,
+          "file": "/Users/huzhangyi/Documents/Codex/2026-06-13/feixiao-pet-github/work/installed-frames/running/01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 19702,
+          "bbox": [
+            17,
+            9,
+            175,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 2,
+          "file": "/Users/huzhangyi/Documents/Codex/2026-06-13/feixiao-pet-github/work/installed-frames/running/02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 19415,
+          "bbox": [
+            20,
+            10,
+            172,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 3,
+          "file": "/Users/huzhangyi/Documents/Codex/2026-06-13/feixiao-pet-github/work/installed-frames/running/03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 19977,
+          "bbox": [
+            18,
+            6,
+            174,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 4,
+          "file": "/Users/huzhangyi/Documents/Codex/2026-06-13/feixiao-pet-github/work/installed-frames/running/04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 19294,
+          "bbox": [
+            20,
+            8,
+            172,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 5,
+          "file": "/Users/huzhangyi/Documents/Codex/2026-06-13/feixiao-pet-github/work/installed-frames/running/05.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 19550,
+          "bbox": [
+            17,
+            10,
+            175,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        }
+      ]
+    },
+    {
+      "state": "review",
+      "expected_frames": 6,
+      "actual_frames": 6,
+      "extraction_method": null,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "/Users/huzhangyi/Documents/Codex/2026-06-13/feixiao-pet-github/work/installed-frames/review/00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 20109,
+          "bbox": [
+            18,
+            5,
+            173,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 1,
+          "file": "/Users/huzhangyi/Documents/Codex/2026-06-13/feixiao-pet-github/work/installed-frames/review/01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 20048,
+          "bbox": [
+            18,
+            6,
+            172,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 2,
+          "file": "/Users/huzhangyi/Documents/Codex/2026-06-13/feixiao-pet-github/work/installed-frames/review/02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 20218,
+          "bbox": [
+            18,
+            5,
+            173,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 3,
+          "file": "/Users/huzhangyi/Documents/Codex/2026-06-13/feixiao-pet-github/work/installed-frames/review/03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 20409,
+          "bbox": [
+            18,
+            5,
+            173,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 4,
+          "file": "/Users/huzhangyi/Documents/Codex/2026-06-13/feixiao-pet-github/work/installed-frames/review/04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 19870,
+          "bbox": [
+            18,
+            6,
+            173,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 5,
+          "file": "/Users/huzhangyi/Documents/Codex/2026-06-13/feixiao-pet-github/work/installed-frames/review/05.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 20165,
+          "bbox": [
+            18,
+            5,
+            173,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        }
+      ]
+    }
+  ]
+}
